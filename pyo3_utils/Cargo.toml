@@ -1,0 +1,15 @@
+[package]
+name = "pyo3_utils"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "pyo3_utils"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.27.1", features = ["extension-module"] }
+
+[package.metadata.maturin]
+name = "pyo3_utils"

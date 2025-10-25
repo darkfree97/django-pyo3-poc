@@ -1,0 +1,18 @@
+[project]
+name = "django-pyo3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=5.2.7",
+    "maturin>=1.9.6",
+]
+
+[build-system]
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
+
+[tool.maturin]
+manifest-path = "pyo3_utils/Cargo.toml"
+strip = true
